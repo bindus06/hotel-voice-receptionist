@@ -1,0 +1,4 @@
+{"notice":"Fictional demo data","name":"Grand Azure Resort & Spa","location":"Bengaluru, Karnataka, India",
+"rooms":[{"type":"Deluxe Room","price_inr":5000},{"type":"Premium Room","price_inr":7500},{"type":"Executive Suite","price_inr":12000}],
+"check_in":"14:00","check_out":"11:00","pool":"06:00-20:00","restaurant":"07:00-22:30","spa":"10:00-20:00",
+"wifi":"Complimentary","parking":"Available","breakfast":"Included in selected packages"}
